@@ -1,0 +1,50 @@
+# Content Model: Personal Portfolio Site
+
+Derived from [PRD.md](PRD.md) — Must-Have features only. Sections listed in the order they appear on the page.
+
+## 1. Navigation
+| Field | Description | Constraints |
+|---|---|---|
+| Nav items | Anchor links to each page section | Exactly 4 items: Home, Data, Music, Contact. Label text ≤ 10 characters each. |
+
+## 2. Hero
+| Field | Description | Constraints |
+|---|---|---|
+| Full name | Primary identity on the page | Plain text, 1 line |
+| Tagline | One-line summary of who he is / what he does | ≤ 90 characters, single sentence, no period at end (headline style) |
+| Intro blurb *(optional)* | 1–2 sentence personal hook bridging data + music | ≤ 220 characters, first-person or neutral, warm/informal tone |
+| Background visual | Wood-texture + bay-blue themed background/photo | Design asset, not copy — sourced/created during visual design, not content entry |
+
+## 3. Data Section (Analytics / Science / Engineering)
+| Field | Description | Constraints |
+|---|---|---|
+| Section heading | e.g. "Data" or "What I Build" | ≤ 5 words |
+| Career narrative | Short paragraph: background, focus areas, what kind of problems he solves | 2–4 sentences, professional but approachable tone |
+| Skills list | Flat list of skills/tools (e.g. Python, SQL, dbt) | 6–12 tags, single words or short phrases, no descriptions |
+| Projects (repeating block) | Representative work samples | 2–4 items. Each item: **Title** (≤ 6 words), **Description** (1–2 sentences), **Link** (external URL — GitHub, case study, or PDF) |
+
+## 4. Music Section
+| Field | Description | Constraints |
+|---|---|---|
+| Section heading | e.g. "Music" | ≤ 5 words |
+| Intro blurb *(optional)* | Short line on his relationship to music | ≤ 150 characters |
+| Embeds (repeating block) | Third-party players (Spotify/SoundCloud/YouTube) | 1–6 items. Each item: **Platform**, **Embed URL/ID**, **Caption** (≤ 8 words, e.g. track/release title) |
+
+## 5. Contact Section
+| Field | Description | Constraints |
+|---|---|---|
+| Section heading | e.g. "Contact" or "Get in Touch" | ≤ 5 words |
+| Prompt line | Short call-to-action inviting contact | ≤ 100 characters |
+| Email | `mailto:` link | Single valid email address |
+| External profile links (repeating block) | LinkedIn, GitHub, social, etc. | 0–5 items. Each item: **Label**, **URL** |
+
+---
+
+## Gaps Between PRD and Content Model
+
+1. **Section order unspecified** — the PRD doesn't say whether Data or Music comes first. This model puts Data before Music on the assumption that employer/client audiences land first; confirm or reverse.
+2. **Hero visual identity is undefined as content** — PRD's Must-Have says "visual identity (wood + bay-blue theme)" but doesn't say if a personal photo is required or if the hero is text/texture only. Needs a decision.
+3. **No minimum/maximum counts in the PRD** — number of projects, skills, and music embeds are not specified anywhere; the ranges above are assumptions, not requirements.
+4. **Resume/CV download is Should-Have, not Must-Have** — excluded here per your "minimal, Must-Have only" instruction. Flagging so it's not forgotten if it gets prioritized later.
+5. **No phone number or location field** — PRD's Must-Have contact requirement only covers email/external links; confirm nothing else (phone, city) is expected.
+6. **No tone/length guidance in the PRD itself** — all length/tone constraints above are inferred to fit a concise single-page layout, not sourced from the PRD. Worth a quick gut-check against your actual voice.
