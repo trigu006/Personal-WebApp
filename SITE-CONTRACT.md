@@ -1,6 +1,6 @@
 # Site Contract: Personal Portfolio Site
 
-Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static site: no backend, no database, no authentication. All behaviour below is CSS/JavaScript only, running client-side.
+Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static site: no backend, no database, no authentication, with one scoped exception — the chat widget (§2.7/§3.6) calls a single Vercel Function (`api/chat.js`); see [CHATBOT-ROADMAP.md](CHATBOT-ROADMAP.md). Everything else below is CSS/JavaScript only, running client-side.
 
 **Assumptions carried forward from open items in the content model** (revisit if wrong): Data section appears before Music section; the Hero uses name + tagline over a textured wood/bay-blue background, with no personal photo required.
 
@@ -65,6 +65,13 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 | Email | `mailto:` link | Single valid email address |
 | External profile links (repeating) | LinkedIn, GitHub, social, etc. | 0–5 items; each: Label, URL |
 
+### 2.7 Chat Widget
+| Field | Description | Constraints |
+|---|---|---|
+| Avatar | Rudy's headshot, used on both the toggle button and the panel header | `icons/Chat Bot - Profile.jpeg` |
+| Greeting message | First bot message shown when the panel opens | 1 short sentence, fixed/static (not generated) |
+| Conversation | User/bot message exchange | Not page content — generated at runtime via `api/chat.js`; see `CHATBOT-ROADMAP.md` |
+
 ---
 
 ## 3. Behaviour Spec
@@ -102,3 +109,12 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 - Section fade/slide-in on first scroll into view, as described in 3.2.
 - All hover transitions, as described in 3.3.
 - No autoplay animation, no parallax, no animation blocking initial content render (first paint shows real content, not blank/loading state).
+
+### 3.6 Chat Widget Behaviour
+- The toggle button is present on every section, fixed bottom-right, always on top (`z-index` above the nav).
+- Clicking the toggle opens the panel (fade + slide-up, ~250ms, same timing as the mobile menu); clicking it again, clicking the panel's close button, or pressing `Escape` closes it.
+- Opening the panel moves focus into the message input; closing it returns focus to the toggle button, so keyboard users never lose their place.
+- Sending a message appends it to the log immediately, shows a pending placeholder for the bot's reply, then replaces that placeholder once the response arrives — never a blank/frozen state while waiting.
+- The send control is disabled while a request is in flight, to prevent double-sends.
+- Any failure (server error, network failure) renders as a normal-looking bot message with a fixed fallback line — there is no distinct "error" UI state.
+- Conversation history lives only in page memory; it is not persisted and resets on reload.

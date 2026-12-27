@@ -11,3 +11,13 @@ Thumbs.db
 
 # Personal source documents (contain private contact info, not for public repo)
 input_docs/
+
+# Secrets (OpenRouter API key, pulled via `vercel env pull .env.local`)
+.env
+.env.local
+.env*.local
+
+# Vercel project link (machine-specific)
+.vercel/
+.vercel
+.env*

@@ -31,7 +31,7 @@ A single-page static site that tells the story of Rudy Trigueros's career and cr
 - Subtle parallax or hover micro-interactions on project/music cards
 - Simple analytics via a privacy-friendly static-compatible script (e.g., Plausible/Umami snippet)
 - Easter egg or playful detail tying data + music themes together
-- AI chatbot (RAG over résumé content, LLM via OpenRouter) — Phase 2, see `CHATBOT-ROADMAP.md`; not built yet
+- AI chatbot (RAG over résumé content, LLM via OpenRouter) — implemented; see `CHATBOT-ROADMAP.md`
 
 ## 4. Technical Constraints
 - Must be fully static: HTML/CSS/JS only, deployable to any static host (e.g., GitHub Pages, Netlify, Vercel static)
@@ -39,7 +39,7 @@ A single-page static site that tells the story of Rudy Trigueros's career and cr
 - No server-side form processing — contact must use `mailto:` or third-party form services (if a form is ever added) or external links
 - Music playback relies on third-party embeds, not self-hosted media infrastructure
 - Must work without JavaScript for core content (progressive enhancement) where feasible
-- Phase 2 exception: the planned RAG chatbot will introduce a minimal serverless backend (Vercel Functions, for retrieval + OpenRouter calls) scoped to that one feature only — the rest of the site stays fully static with no backend
+- Phase 2 exception: the RAG chatbot introduces one minimal serverless backend route (`api/chat.js`, a Vercel Function, for retrieval + OpenRouter calls) scoped to that one feature only — the rest of the site stays fully static with no backend
 
 ## 5. Design Standard (Summary)
 The visual language evokes a hip San Francisco startup office: warm wood-grain textures and surfaces, paired with cool bay-blue accents reflecting the water and fog. Typography is clean and modern, contrasted against organic, tactile backgrounds (desk textures, coffee-mug accents) to keep the technical content feeling approachable. The overall tone is polished but informal — credible enough for a recruiter, warm enough for a friend.

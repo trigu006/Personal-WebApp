@@ -1,0 +1,72 @@
+[
+  {
+    "id": "summary",
+    "section": "Summary",
+    "text": "Rudy Trigueros is an award-winning program/project manager (PMP), data analyst, data scientist, and consultant with over 10 years of experience across financial services, telecom, and management consulting."
+  },
+  {
+    "id": "education",
+    "section": "Education",
+    "text": "Rudy holds a Master of Liberal Arts in Systems Engineering from Harvard Extension School (Dec 2024, GPA 4.0, Dean's List), an MS in Finance from Georgetown University's McDonough School of Business (May 2017, GPA 4.0, Valedictorian), and an MBA from the University of Minnesota's Carlson School of Management (May 2015, GPA 3.96, Carlson Scholar, Top 5%)."
+  },
+  {
+    "id": "cert-pmp",
+    "section": "Certification",
+    "text": "Certification: Project Management Professional (PMP), issued by the Project Management Institute (PMI), December 2018."
+  },
+  {
+    "id": "cert-deloitte-dsp",
+    "section": "Certification",
+    "text": "Certification: Deloitte Data Scientist Professional, issued by DataCamp (Deloitte), November 2023."
+  },
+  {
+    "id": "cert-aws-mle",
+    "section": "Certification",
+    "text": "Certification: AWS Certified Machine Learning Engineer – Associate, issued by Amazon Web Services (AWS), February 2025."
+  },
+  {
+    "id": "cert-snowpro",
+    "section": "Certification",
+    "text": "Certification: SnowPro Core, issued by Snowflake, August 2026."
+  },
+  {
+    "id": "cert-tableau",
+    "section": "Certification",
+    "text": "Certification: Tableau Desktop Specialist, issued by Tableau Software, June 2020."
+  },
+  {
+    "id": "cert-additional",
+    "section": "Certification",
+    "text": "Additional certifications: Certified Scrum Product Owner (CSPO) from Scrum Alliance (May 2024); Microsoft Azure Fundamentals (March 2023); Certified Associate in Python Programming (PCAP) from the Python Institute (November 2022); SAS Certified Associate, Fundamentals SAS 9.4 (March 2020); Six Sigma Black Belt from the Management & Strategy Institute (December 2015)."
+  },
+  {
+    "id": "skills",
+    "section": "Skills",
+    "text": "Technical skills: Java, JavaScript, Python, Snowflake, SAS, SQL, Tableau, Claude Code, GitHub. Program/project management skills: Agile, process improvement, change management, Six Sigma, financial valuation and analysis."
+  },
+  {
+    "id": "employer-jpmorganchase",
+    "section": "Experience",
+    "text": "Employer: JPMorganChase, Dallas, TX, July 2025 to present. Role: Quant Analytics Manager (July 2025 – Present). Built a Claude Code/Haiku-driven call-transcript review workflow that found 3.6% of payment-plan calls were being misrouted. Managed projects and ML initiatives, earning two recognition awards within the first ten months. Built LDA topic models on call hang-up rates that identified patterns saving roughly $7M per year in non-Chase-branded-call payments. Led financial analyses that produced about $1M in annual benefits."
+  },
+  {
+    "id": "employer-deloitte",
+    "section": "Experience",
+    "text": "Employer: Deloitte, Dallas, TX, November 2021 to July 2025. Roles: Manager (May 2024 – July 2025) and Senior Consultant (November 2021 – May 2024). As Manager: led GraphQL API onboarding and built Power BI dashboards, earning a performance award; ran change-management initiatives with a 100% success rate. As Senior Consultant: built process maps and Tableau dashboards rated \"Exceptional\"; built a Python-based mainframe-discovery tool that cut analysis time by 98%, earning entry into Deloitte's AI Institute; built a PySpark healthcare machine-learning capstone project; built Power BI and ETL pipelines that surfaced $9M in cost reductions across 5 locations; built RESTful APIs that saved 4 weeks of manual work."
+  },
+  {
+    "id": "employer-bofa",
+    "section": "Experience",
+    "text": "Employer: Bank of America, Phoenix, AZ, January 2019 to October 2021. Roles: VP, Consumer Product Strategy Analyst III (February 2021 – October 2021) and AVP, Consumer Product Strategy Analyst III (January 2019 – January 2021). As VP: won the Performance Excellence award (top 0.5% of performers); built a \"System Downtime\" Tableau report that recovered over 10,000 hours of lost productivity in its first month; automated SAS-based staffing forecasts, saving 35 days per year. As AVP: built Oracle SQL and VBA tools that saved 144 hours per year per FTE; built SQL/SAS reports valuing $74M in benefit savings; received an \"Exceeds\" performance rating two years running; used Visio process mapping to cut lead time by 60%."
+  },
+  {
+    "id": "employer-dish",
+    "section": "Experience",
+    "text": "Employer: DISH, Englewood, CO, July 2015 to January 2019. Roles: Programming Lead (March 2017 – January 2019) and Senior Business Operations Analyst (July 2015 – March 2017). As Programming Lead: negotiated vendor contracts, reducing costs by 34% (about $3M); valued a lost channel opportunity at $1.1M using NPV and sensitivity models; built macros that cut lead time by 60%; rectified a 3-year-old vendor data error, improving data accuracy by 40%; ran a corporate-wide training program rated 4+ stars. As Senior Business Operations Analyst: delivered 10 projects including a Spanish-language UI, saving $5M via reduced truck rolls; built self-service solutions saving $2.5M annually."
+  },
+  {
+    "id": "awards",
+    "section": "Awards",
+    "text": "Awards and recognition: Deloitte \"Applause\" Award (December 2022, January 2024, August 2024); Deloitte Cloud Engineering Eminence Competition Finalist (December 2023); Deloitte Catalyst Entrepreneurial Competition Finalist (December 2022); Bank of America Performance Excellence Award, top 0.5% of performers (2021)."
+  }
+]
