@@ -101,7 +101,18 @@ Translates the "hip SF startup office" atmosphere from [PRD.md](PRD.md) into con
 
 ---
 
+## 6. Timeline (Résumé Section)
+
+- **Line:** 2px solid `border-grain`, vertical, running the full height of the timeline container.
+- **Dot:** 14px circle, `accent-primary` fill, with a 3px `bg-primary` ring around it so it reads as punching through the line. One per employer, centered on the line.
+- **Employer logo:** shown as a ~40px badge inside the entry's content block (next to the employer name), not in place of the dot — the dot is the permanent marker, so the timeline still renders correctly before logos are uploaded.
+- **Certification badges:** ~56px icon, centered, with the name below in Inter 500 / 0.8125rem and issuer + date below that in `text-secondary` / 0.75rem. Five across in a row, `space-lg` gap, wrapping to fewer per row on mobile.
+- Entries are single-column (content always to the right of the line) at every viewport width — no left/right alternating layout, consistent with the rest of the site's single-column mobile pattern (see `SITE-CONTRACT.md` §3.4).
+
+---
+
 ## Open Items
 
 - Dark mode is intentionally out of scope for this document (per PRD, it's Nice-to-Have). If it's prioritized later, it needs its own palette table — don't retrofit `bg-deep-wood`/`text-on-dark` as a dark-mode base, they're a single-surface treatment, not a full theme.
 - Fraunces and IBM Plex Mono are Google Fonts (free, self-hostable); Inter is as well. No licensing blocker, but confirm font-loading strategy (self-hosted vs. Google Fonts CDN) fits the "fast load" Must-Have in the PRD — a CDN font request adds a render-blocking round trip if not handled with `font-display: swap`.
+- The Timeline section's 5 certification icons and 4 employer logos aren't uploaded yet — the dot/line treatment is designed to look complete without them, but the badges will look like empty slots until the real assets land in `icons/`.

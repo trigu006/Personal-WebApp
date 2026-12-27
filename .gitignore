@@ -8,3 +8,6 @@ Thumbs.db
 
 # Claude Code local settings (machine-specific, not shared)
 .claude/settings.local.json
+
+# Personal source documents (contain private contact info, not for public repo)
+input_docs/

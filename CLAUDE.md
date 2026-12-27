@@ -17,3 +17,4 @@ Read these before making the related kind of decision — don't duplicate their 
 | [CONTENT-MODEL.md](CONTENT-MODEL.md) | You're adding or editing a content field and need its description, format, or length/tone constraint. |
 | [SITE-CONTRACT.md](SITE-CONTRACT.md) | You're building page structure or any interactive behavior: section order, nav/scroll behavior, hover states, mobile layout changes. |
 | [DESIGN-STANDARD.md](DESIGN-STANDARD.md) | You're making a visual decision: color, typography, spacing, texture/atmosphere effects, or transition timing/easing. |
+| [CHATBOT-ROADMAP.md](CHATBOT-ROADMAP.md) | You're working on the Phase 2 RAG chatbot feature — not yet implemented; the rest of this file's "no backend" rule still describes the site as it stands today. |
