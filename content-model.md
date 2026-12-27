@@ -28,7 +28,7 @@ Derived from [PRD.md](PRD.md) — Must-Have features only. Sections listed in th
 |---|---|---|
 | Section heading | e.g. "Music" | ≤ 5 words |
 | Intro blurb *(optional)* | Short line on his relationship to music | ≤ 150 characters |
-| Embeds (repeating block) | Third-party players (Spotify/SoundCloud/YouTube) | 1–6 items. Each item: **Platform**, **Embed URL/ID**, **Caption** (≤ 8 words, e.g. track/release title) |
+| Songs (table, 1 row per song) | Rendered as a table with three columns | 1–6 rows. Each row: **Song title** (≤ 8 words), **Player** (an embedded iframe widget when a usable embed URL exists for the platform — Spotify/SoundCloud/YouTube — otherwise a fallback link that opens the track's page in a new tab), **Info** (0 or more award/recognition entries, each a logo + short description pair, logo left and description right; description ≤ 100 characters per entry) |
 
 ## 5. Contact Section
 | Field | Description | Constraints |

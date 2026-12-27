@@ -4,7 +4,7 @@
 A single-page static website for Rudy Trigueros that walks visitors through his career in data analytics/science/engineering and his music, in one scroll. It's built to serve two audiences at once — casual visitors getting to know him, and employers/clients evaluating his work — inside a "hip San Francisco startup office" atmosphere: wood tones paired with San Francisco Bay blues.
 
 ## Stack
-- Static single-page site: **one `index.html` file**, with CSS and JavaScript embedded in it (no separate `.css`/`.js` files).
+- Static single-page site: **one `index.html` file**, with CSS and JavaScript embedded in it (no separate `.css`/`.js` files). An `/icons` folder holds static image assets (e.g. platform logos) referenced by `<img>` — the "single file" rule covers markup/style/behavior, not images.
 - No frameworks, no npm, no build tools. Nothing to install or compile — the HTML file is the deployable artifact.
 - No backend, no database, no authentication. All behavior is client-side CSS/JS only.
 
