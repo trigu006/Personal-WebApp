@@ -12,9 +12,10 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 |---|---|---|
 | 1 | Navigation | Lets a visitor jump directly to any section without scrolling through the whole page. |
 | 2 | Hero | Establishes identity and sets the wood + bay-blue atmosphere the instant the page loads. |
-| 3 | Data | Demonstrates professional data analytics/science/engineering capability to employers and clients. |
-| 4 | Music | Shows the creative side of his work and gives visitors direct access to listen. |
-| 5 | Contact | Gives every visitor — casual or professional — a frictionless way to reach him. |
+| 3 | Résumé | Gives a scannable, chronological walkthrough of his experience so employers can verify it without leaving the page. |
+| 4 | Data | Demonstrates professional data analytics/science/engineering capability to employers and clients. |
+| 5 | Music | Shows the creative side of his work and gives visitors direct access to listen. |
+| 6 | Contact | Gives every visitor — casual or professional — a frictionless way to reach him. |
 
 ---
 
@@ -23,7 +24,7 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 ### 2.1 Navigation
 | Field | Description | Constraints |
 |---|---|---|
-| Nav items | Anchor links to Hero, Data, Music, Contact | Exactly 4 items; label ≤ 10 characters each |
+| Nav items | Anchor links to Hero, Résumé, Data, Music, Contact | Exactly 5 items; label ≤ 10 characters each |
 
 ### 2.2 Hero
 | Field | Description | Constraints |
@@ -33,7 +34,15 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 | Intro blurb *(optional)* | 1–2 sentence hook bridging data + music | ≤ 220 characters, warm/informal tone |
 | Background visual | Wood-texture + bay-blue themed background | Design asset, not copy |
 
-### 2.3 Data
+### 2.3 Résumé
+| Field | Description | Constraints |
+|---|---|---|
+| Section heading | e.g. "Résumé" | ≤ 5 words |
+| Intro blurb *(optional)* | Short line framing the walkthrough | ≤ 150 characters |
+| Certifications (repeating) | Featured strip above the timeline | Exactly 5 items; each: Icon (badge image), Name, Issuer, Date |
+| Timeline entries (repeating) | One per employer, most recent first | Exactly 4 items; each: Employer name, Logo (image), Location, Overall date range, Roles (repeating: title + date range), Highlights (2–3 curated bullets, ≤ 160 characters each) |
+
+### 2.4 Data
 | Field | Description | Constraints |
 |---|---|---|
 | Section heading | e.g. "Data" | ≤ 5 words |
@@ -41,14 +50,14 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 | Skills list | Flat list of skills/tools | 6–12 tags, single words or short phrases |
 | Projects (repeating) | Representative work samples | 2–4 items; each: Title (≤ 6 words), Description (1–2 sentences), Link (external URL) |
 
-### 2.4 Music
+### 2.5 Music
 | Field | Description | Constraints |
 |---|---|---|
 | Section heading | e.g. "Music" | ≤ 5 words |
 | Intro blurb *(optional)* | Short line on his relationship to music | ≤ 150 characters |
-| Embeds (repeating) | Third-party players (Spotify/SoundCloud/YouTube) | 1–6 items; each: Platform, Embed URL/ID, Caption (≤ 8 words) |
+| Songs (table, repeating) | Rendered as a table: Song / Player / Info columns | 1–6 rows; each: Song title (≤ 8 words), Player (embedded iframe when available, otherwise a fallback link), Info (0+ award entries, each a logo + description pair) |
 
-### 2.5 Contact
+### 2.6 Contact
 | Field | Description | Constraints |
 |---|---|---|
 | Section heading | e.g. "Contact" | ≤ 5 words |
@@ -68,6 +77,7 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 ### 3.2 Scroll Behaviour
 - Vertical scroll only; no scroll-snap (continuous, natural scrolling).
 - As each section enters the viewport, its content fades/slides in once (opacity 0→1, slight upward translate, ~400–600ms ease-out). Triggers once per element via `IntersectionObserver`; does not re-trigger on scroll-back.
+- Each Résumé timeline entry gets this same treatment individually, triggering as it scrolls into view — safe here since entries are `div`s, not table rows (the Music table's rows use a single wrapper-level reveal instead, since CSS transforms don't apply to `table-row` boxes).
 - Users with `prefers-reduced-motion: reduce` see no scroll-triggered animation — content renders in its final state immediately.
 
 ### 3.3 Hover States by Element Type
@@ -80,9 +90,10 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 | Any clickable element | `cursor: pointer` |
 
 ### 3.4 Mobile Layout Changes (breakpoint: ~768px)
-- Navigation collapses into a hamburger menu; tapping opens a full-width (or slide-in) overlay listing the same 4 anchor links, closes on link tap or outside-tap.
+- Navigation collapses into a hamburger menu; tapping opens a full-width (or slide-in) overlay listing the same 5 anchor links, closes on link tap or outside-tap.
 - Skills tags and project cards reflow from multi-column grid to single column.
 - Music embeds stack vertically, full width.
+- The Résumé timeline's vertical line and dots shift to the left edge of the viewport, with entry content occupying the full width to the right — consistent with the site's single-column mobile pattern elsewhere.
 - Hero tagline/name font sizes scale down; background visual crops/repositions for portrait aspect ratio.
 - All tap targets (nav items, links, cards) sized ≥ 44×44px.
 

@@ -313,6 +313,159 @@
     max-width: 480px;
   }
 
+  /* ---------- Résumé section ---------- */
+  #resume { background: var(--bg-primary); }
+
+  .resume-subheading {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin: 0 0 var(--space-md);
+  }
+
+  .cert-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+    margin: var(--space-xl) 0 var(--space-3xl);
+  }
+
+  .cert-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+  }
+
+  .cert-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 8px;
+  }
+
+  .cert-icon-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-secondary);
+    color: var(--accent-primary);
+  }
+
+  .cert-icon-placeholder svg { width: 28px; height: 28px; }
+
+  .cert-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cert-name {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 0.8125rem;
+    color: var(--text-primary);
+  }
+
+  .cert-meta {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+  }
+
+  .timeline {
+    position: relative;
+    margin-top: var(--space-xl);
+  }
+
+  .timeline-entry {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: var(--space-2xl);
+  }
+
+  .timeline-entry:last-child { margin-bottom: 0; }
+
+  .timeline-entry::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 0;
+    bottom: calc(-1 * var(--space-2xl));
+    width: 2px;
+    background: var(--border-grain);
+  }
+
+  .timeline-entry:last-child::before { display: none; }
+
+  .timeline-dot {
+    position: absolute;
+    left: 1px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    box-shadow: 0 0 0 3px var(--bg-primary);
+  }
+
+  .timeline-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+  }
+
+  .timeline-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 8px;
+    border: 1px solid var(--border-grain);
+    background: var(--bg-primary);
+    padding: 4px;
+  }
+
+  .timeline-meta {
+    margin-top: var(--space-xs);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+  }
+
+  .timeline-roles {
+    margin-top: var(--space-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .timeline-role {
+    font-size: 0.9375rem;
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  .timeline-role span {
+    margin-left: var(--space-sm);
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+  }
+
+  .timeline-highlights {
+    margin: var(--space-md) 0 0;
+    padding-left: 1.1em;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .timeline-highlights li {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+  }
+
   /* ---------- Data & Music sections ---------- */
   #data { background: var(--bg-secondary); }
   #music { background: var(--bg-primary); }
@@ -607,6 +760,7 @@
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#hero" data-nav>Home</a></li>
+      <li><a href="#resume" data-nav>Résumé</a></li>
       <li><a href="#data" data-nav>Data</a></li>
       <li><a href="#music" data-nav>Music</a></li>
       <li><a href="#contact" data-nav>Contact</a></li>
@@ -623,6 +777,142 @@
       <p class="hero-tagline">Data engineer by day, musician by night</p>
       <!-- TODO: optional intro blurb, ≤220 characters -->
       <p class="hero-blurb">I build data systems that hold up under pressure, and write songs in whatever time is left over.</p>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="container">
+      <div class="section-heading reveal">
+        <h2>Résumé</h2>
+        <p class="section-intro">Ten-plus years across financial services, telecom, and consulting — the highlights, in order.</p>
+      </div>
+
+      <p class="resume-subheading reveal">Certifications</p>
+      <div class="cert-strip reveal">
+        <div class="cert-badge">
+          <img src="icons/PMP.png" alt="PMP certification" class="cert-icon">
+          <div class="cert-text">
+            <span class="cert-name">PMP</span>
+            <span class="cert-meta">PMI &middot; Dec 2018</span>
+          </div>
+        </div>
+        <div class="cert-badge">
+          <!-- TODO: replace with icons/Deloitte Data Scientist Professional.png once uploaded -->
+          <span class="cert-icon cert-icon-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="8" r="5"/>
+              <path d="M8.5 12.5 6 21 12 18 18 21 15.5 12.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="cert-text">
+            <span class="cert-name">Data Scientist Professional</span>
+            <span class="cert-meta">DataCamp (Deloitte) &middot; Nov 2023</span>
+          </div>
+        </div>
+        <div class="cert-badge">
+          <img src="icons/AWS Machine Learning Engineer - Associate.png" alt="AWS Certified Machine Learning Engineer Associate" class="cert-icon">
+          <div class="cert-text">
+            <span class="cert-name">ML Engineer – Associate</span>
+            <span class="cert-meta">AWS &middot; Feb 2025</span>
+          </div>
+        </div>
+        <div class="cert-badge">
+          <img src="icons/SnowPro Core.png" alt="SnowPro Core certification" class="cert-icon">
+          <div class="cert-text">
+            <span class="cert-name">SnowPro Core</span>
+            <span class="cert-meta">Snowflake &middot; Aug 2026</span>
+          </div>
+        </div>
+        <div class="cert-badge">
+          <img src="icons/Tableau Desktop Specialist.png" alt="Tableau Desktop Specialist certification" class="cert-icon">
+          <div class="cert-text">
+            <span class="cert-name">Desktop Specialist</span>
+            <span class="cert-meta">Tableau &middot; June 2020</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="resume-subheading reveal">Experience</p>
+      <div class="timeline">
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-header">
+            <img src="icons/JPMorgan Chase.png" alt="JPMorganChase logo" class="timeline-logo">
+            <div>
+              <h3>JPMorganChase</h3>
+              <p class="timeline-meta">Dallas, TX &middot; July 2025 – Present</p>
+            </div>
+          </div>
+          <div class="timeline-roles">
+            <p class="timeline-role">Quant Analytics Manager <span>July 2025 – Present</span></p>
+          </div>
+          <ul class="timeline-highlights">
+            <li>LDA-model hang-up-rate analysis saving $7M/year in non-Chase-branded-call payments</li>
+            <li>Claude Code/Haiku workflow that found 3.6% of payment-plan calls misrouted</li>
+            <li>Two recognition awards in the first ten months</li>
+          </ul>
+        </div>
+
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-header">
+            <img src="icons/Deloitte.png" alt="Deloitte logo" class="timeline-logo">
+            <div>
+              <h3>Deloitte</h3>
+              <p class="timeline-meta">Dallas, TX &middot; Nov 2021 – July 2025</p>
+            </div>
+          </div>
+          <div class="timeline-roles">
+            <p class="timeline-role">Manager <span>May 2024 – July 2025</span></p>
+            <p class="timeline-role">Senior Consultant <span>Nov 2021 – May 2024</span></p>
+          </div>
+          <ul class="timeline-highlights">
+            <li>Power BI/ETL dashboard surfacing $9M in cost reductions across 5 locations</li>
+            <li>Python mainframe-discovery tool cutting analysis time 98% (earned entry to Deloitte's AI Institute)</li>
+            <li>Change-management program hitting 100% post-deployment success</li>
+          </ul>
+        </div>
+
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-header">
+            <img src="icons/Bank of America.png" alt="Bank of America logo" class="timeline-logo">
+            <div>
+              <h3>Bank of America</h3>
+              <p class="timeline-meta">Phoenix, AZ &middot; Jan 2019 – Oct 2021</p>
+            </div>
+          </div>
+          <div class="timeline-roles">
+            <p class="timeline-role">VP, Consumer Product Strategy Analyst III <span>Feb 2021 – Oct 2021</span></p>
+            <p class="timeline-role">AVP, Consumer Product Strategy Analyst III <span>Jan 2019 – Jan 2021</span></p>
+          </div>
+          <ul class="timeline-highlights">
+            <li>SQL/SAS reports valuing $74M in benefit savings, securing department funding</li>
+            <li>"System Downtime" Tableau report recovering 10,000+ hours of lost productivity in its first month</li>
+            <li>"Performance Excellence" award (top 0.5% of performers)</li>
+          </ul>
+        </div>
+
+        <div class="timeline-entry reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-header">
+            <img src="icons/DISH.png" alt="DISH logo" class="timeline-logo">
+            <div>
+              <h3>DISH</h3>
+              <p class="timeline-meta">Englewood, CO &middot; July 2015 – Jan 2019</p>
+            </div>
+          </div>
+          <div class="timeline-roles">
+            <p class="timeline-role">Programming Lead <span>March 2017 – Jan 2019</span></p>
+            <p class="timeline-role">Senior Business Operations Analyst <span>July 2015 – March 2017</span></p>
+          </div>
+          <ul class="timeline-highlights">
+            <li>Rectified a 3-year vendor data error, improving data accuracy 40%</li>
+            <li>Managed 10 projects yielding $5M in savings from reduced truck rolls</li>
+            <li>Identified $1.1M in lost channel valuation via NPV/sensitivity models</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -669,7 +959,7 @@
       <div class="section-heading reveal">
         <h2>Music</h2>
         <!-- TODO: optional intro blurb, ≤150 characters -->
-        <p class="section-intro">Songs written and recorded in the margins of everything else.</p>
+        <p class="section-intro">In my spare time, I write music as <b>Rudy Trigs</b>.</p>
       </div>
 
       <!-- TODO: add/remove rows for 1-6 real songs. Each row: Song title, Player

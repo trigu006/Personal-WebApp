@@ -13,6 +13,7 @@ A single-page static site that tells the story of Rudy Trigueros's career and cr
 ### Must-Have (static-site constraints: no backend, no database, no auth)
 - Single scrollable page with clear navigation/anchor links to each section
 - Hero section with name, short tagline, and visual identity (wood + bay-blue theme)
+- Résumé section: featured certifications strip plus a chronological, employer-by-employer timeline built from his résumé
 - Data section: career narrative, skills, and representative projects (static text/images, optionally linking to external case studies, GitHub, or PDFs)
 - Music section: embedded players via third-party platforms (e.g., Spotify, SoundCloud, YouTube embeds) — no self-hosted audio backend needed
 - Contact section with `mailto:` link and/or links to external profiles (LinkedIn, GitHub, social) — no contact form requiring server processing
@@ -30,6 +31,7 @@ A single-page static site that tells the story of Rudy Trigueros's career and cr
 - Subtle parallax or hover micro-interactions on project/music cards
 - Simple analytics via a privacy-friendly static-compatible script (e.g., Plausible/Umami snippet)
 - Easter egg or playful detail tying data + music themes together
+- AI chatbot (RAG over résumé content, LLM via OpenRouter) — Phase 2, see `CHATBOT-ROADMAP.md`; not built yet
 
 ## 4. Technical Constraints
 - Must be fully static: HTML/CSS/JS only, deployable to any static host (e.g., GitHub Pages, Netlify, Vercel static)
@@ -37,6 +39,7 @@ A single-page static site that tells the story of Rudy Trigueros's career and cr
 - No server-side form processing — contact must use `mailto:` or third-party form services (if a form is ever added) or external links
 - Music playback relies on third-party embeds, not self-hosted media infrastructure
 - Must work without JavaScript for core content (progressive enhancement) where feasible
+- Phase 2 exception: the planned RAG chatbot will introduce a minimal serverless backend (Vercel Functions, for retrieval + OpenRouter calls) scoped to that one feature only — the rest of the site stays fully static with no backend
 
 ## 5. Design Standard (Summary)
 The visual language evokes a hip San Francisco startup office: warm wood-grain textures and surfaces, paired with cool bay-blue accents reflecting the water and fog. Typography is clean and modern, contrasted against organic, tactile backgrounds (desk textures, coffee-mug accents) to keep the technical content feeling approachable. The overall tone is polished but informal — credible enough for a recruiter, warm enough for a friend.
