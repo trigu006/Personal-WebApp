@@ -111,8 +111,18 @@ Translates the "hip SF startup office" atmosphere from [PRD.md](PRD.md) into con
 
 ---
 
+## 7. Chat Widget
+
+- **Toggle button:** 64px circle, fixed bottom-right (`space-lg` inset from both edges), showing Rudy's headshot (`icons/Chat Bot - Profile.jpeg`) as the avatar, `shadow-card`. Hover lifts to `shadow-card-hover` with a max 1.05x scale (same ceiling as the rest of the site's hover rule).
+- **Panel:** 340px wide (full-width minus gutters on mobile), opens just above the toggle button with the same fade + 16px slide-up as other menu transitions (`dur-menu` / `ease-hover`). Header uses `bg-deep-wood` / `text-on-dark` (the site's one dark surface treatment), body is `bg-primary`.
+- **Message bubbles:** user messages right-aligned on `accent-primary` / `text-on-dark`; bot messages left-aligned on `bg-secondary` / `text-primary`. 12px corner radius with the "origin" corner (bottom-right for user, bottom-left for bot) reduced to 4px, a common chat-bubble convention that reads as directional without needing a tail graphic.
+- **Not a `.reveal` element** — it's a persistent control, not scroll content, so it doesn't fade in with the page.
+- **Mobile:** panel expands to fill the viewport minus a small margin, rather than staying a fixed small popover.
+
+---
+
 ## Open Items
 
 - Dark mode is intentionally out of scope for this document (per PRD, it's Nice-to-Have). If it's prioritized later, it needs its own palette table — don't retrofit `bg-deep-wood`/`text-on-dark` as a dark-mode base, they're a single-surface treatment, not a full theme.
 - Fraunces and IBM Plex Mono are Google Fonts (free, self-hostable); Inter is as well. No licensing blocker, but confirm font-loading strategy (self-hosted vs. Google Fonts CDN) fits the "fast load" Must-Have in the PRD — a CDN font request adds a render-blocking round trip if not handled with `font-display: swap`.
-- The Timeline section's 5 certification icons and 4 employer logos aren't uploaded yet — the dot/line treatment is designed to look complete without them, but the badges will look like empty slots until the real assets land in `icons/`.
+- The Timeline section's certification icons and employer logos are now uploaded, except the Deloitte Data Scientist Professional cert, which still shows the placeholder badge until that one icon is added to `icons/`.
