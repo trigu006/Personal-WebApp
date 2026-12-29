@@ -48,7 +48,7 @@ Derived from [PRD.md](PRD.md) and [CONTENT-MODEL.md](CONTENT-MODEL.md). Static s
 | Section heading | e.g. "Data" | ≤ 5 words |
 | Career narrative | Background, focus areas, kind of problems solved | 2–4 sentences, professional but approachable tone |
 | Skills list | Flat list of skills/tools | 6–12 tags, single words or short phrases |
-| Projects (repeating) | Representative work samples | 2–4 items; each: Title (≤ 6 words), Description (1–2 sentences), Link (external URL) |
+| Projects (repeating) | Representative work samples | 2–4 items; each: Title (≤ 6 words), Thumbnail (image), Description (1–2 sentences), Link (external URL) |
 
 ### 2.5 Music
 | Field | Description | Constraints |

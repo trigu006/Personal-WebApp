@@ -111,7 +111,13 @@ Translates the "hip SF startup office" atmosphere from [PRD.md](PRD.md) into con
 
 ---
 
-## 7. Chat Widget
+## 7. Project Thumbnails (Data Section)
+
+- **Photo thumbnail** (site screenshot): fills the card's full width, 16:9 aspect ratio, `object-fit: cover`, 8px corner radius, `space-md` gap below it before the title.
+- **Icon thumbnail** (e.g. a GitHub repo with no useful screenshot): same box dimensions, but centered on a solid `bg-deep-wood` fill with the mark in `text-on-dark` at 48px — reads as a deliberate badge, not a missing image.
+- Both sit above the card's existing title/description/link, inside the same `.card` padding — no separate container needed.
+
+## 8. Chat Widget
 
 - **Toggle button:** 64px circle, fixed bottom-right (`space-lg` inset from both edges), showing Rudy's headshot (`icons/Chat Bot - Profile.jpeg`) as the avatar, `shadow-card`. Hover lifts to `shadow-card-hover` with a max 1.05x scale (same ceiling as the rest of the site's hover rule).
 - **Panel:** 340px wide (full-width minus gutters on mobile), opens just above the toggle button with the same fade + 16px slide-up as other menu transitions (`dur-menu` / `ease-hover`). Header uses `bg-deep-wood` / `text-on-dark` (the site's one dark surface treatment), body is `bg-primary`.

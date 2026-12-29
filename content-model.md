@@ -31,7 +31,7 @@ Derived from `input_docs/R. Trigueros - Résumé.pdf`.
 | Section heading | e.g. "Data" or "What I Build" | ≤ 5 words |
 | Career narrative | Short paragraph: background, focus areas, what kind of problems he solves | 2–4 sentences, professional but approachable tone |
 | Skills list | Flat list of skills/tools (e.g. Python, SQL, dbt) | 6–12 tags, single words or short phrases, no descriptions |
-| Projects (repeating block) | Representative work samples | 2–4 items. Each item: **Title** (≤ 6 words), **Description** (1–2 sentences), **Link** (external URL — GitHub, case study, or PDF) |
+| Projects (repeating block) | Representative work samples | 2–4 items. Each item: **Title** (≤ 6 words), **Thumbnail** (image asset — a site screenshot, or an icon-style placeholder such as the GitHub mark for a code repo), **Description** (1–2 sentences), **Link** (external URL — GitHub, case study, or PDF) |
 
 ## 5. Music Section
 | Field | Description | Constraints |
